@@ -1,1 +1,0 @@
-## Basic Javascript and Ajax
