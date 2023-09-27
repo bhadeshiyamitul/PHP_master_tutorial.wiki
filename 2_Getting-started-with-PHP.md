@@ -79,3 +79,15 @@
 - Array operators
   - For full details now open this link (https://tutorialsclass.com/php-operators/)
 
+8) Types of PHP Errors
+ - There are four basic types of run-time errors in PHP:
+   - **Notices:** These are small, non-critical errors that PHP encounters while executing a script. For example, if you are accessing a variable that 
+     has not yet been defined. By default, such errors are not displayed to the user at all.
+   - **Warnings:** These are some serious errors – for example, if you try to include a file using include() function and file does not exist at given 
+     path. By default, these errors are displayed to the user, but they do not terminate PHP script and rest of the program executes.
+   - **Fatal errors:** These are critical errors in php. For example, calling a function that does not exist. These errors immediately terminate the PHP 
+     script’s execution. By default these are visible to the users in browser.
+   - **Parse Error:** These errors also terminate the php script execution immediately. Beginners encounter these errors often, when there is mistake in 
+     PHP code/syntax. For example, when we miss semicolon or does not close brackets properly.
+   - For full details now open this link (https://tutorialsclass.com/php-errors/)
+
