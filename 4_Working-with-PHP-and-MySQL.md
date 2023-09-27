@@ -20,22 +20,22 @@
        Use PHP code to establish a connection to the database. Depending on the database extension you choose, you'll use different functions and 
        methods.Here are examples for connecting using mysqli extensions:
 
-          `<?PHP` <br>
-          `$host = "localhost";`<br>
-          `$username = "your_username";`<br>
-          `$password = "your_password";`<br>
-          `$database = "your_database";`<br>
+          <?PHP
+          $host = "localhost";
+          $username = "your_username";
+          $password = "your_password";
+          $database = "your_database";
 
-          `// Create a connection`<br>
-          `$conn = new mysqli($host, $username, $password, $database);`<br>
+          // Create a connection
+          $conn = new mysqli($host, $username, $password, $database);
 
-          `// Check connection`<br>
-          `if ($conn->connect_error) {`<br>
-              `die("Connection failed: " . $conn->connect_error);`<br>
-          `} else {`<br>
-              `echo "Connected successfully!";`<br>
-          `}`<br>
-          `?>`<br>
+          // Check connection
+          if ($conn->connect_error) {
+              die("Connection failed: " . $conn->connect_error);
+          } else {
+              echo "Connected successfully!";
+          }
+          ?>
 
 2) CRUD operation with single table 
 
