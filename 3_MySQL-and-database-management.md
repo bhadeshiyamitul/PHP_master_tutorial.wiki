@@ -319,4 +319,55 @@ Please cover below points and also do practice on the PHPMyAdmin
          `FROM Employees e1`<br>
          `LEFT JOIN Employees e2 ON e1.ManagerID = e2.EmployeeID;`<br>
 
-9) [Aggregate Functions](https://www.javatpoint.com/mysql-aggregate-functions)
+9) Aggregate Functions (https://www.javatpoint.com/mysql-aggregate-functions)
+  - **1. COUNT():**
+   - **Description:** Counts the number of rows that match a specified condition or the total number of rows in a result set.
+     **Example**
+   - `SELECT COUNT(*) FROM Employees WHERE Department = 'Sales';`
+
+ - **2. SUM():**
+   - **Description:** Calculates the sum of values in a numeric column.
+     **Example**
+   - `SELECT SUM(Salary) FROM Employees;`
+
+ - **3. AVG():**
+   - **Description:** Computes the average (mean) of values in a numeric column.
+   **Example**
+   - `SELECT AVG(Age) FROM Employees;`
+
+ - **4. MIN():**
+   - **Description:** The column from which to find the minimum value.
+   **Example**
+   - `SELECT MIN(Salary) FROM Employees;`
+
+ - **5. MAX():**
+   - **Description:** Retrieves the maximum value in a column.
+   **Example**
+   - `SELECT MAX(Age) FROM Employees;`
+
+ - **6. GROUP_CONCAT():**
+   - **Description:** The GROUP_CONCAT() function concatenates values from multiple rows into a single string, separated by a specified delimiter. It's commonly used when you want to combine values from multiple rows within a group into a comma-separated list or another custom format.
+   **Example**
+   - `SELECT Department, GROUP_CONCAT(FirstName ORDER BY LastName ASC SEPARATOR ', ') AS EmployeeList`<br>
+      `FROM Employees`<br>
+      `WHERE Department = 'Sales'`<br>
+      `GROUP BY Department;`<br>
+
+ - **7. FIRST():**
+   - **Description:** The FIRST() function returns the first value in a grouped set of values. It's typically used with the GROUP BY clause to retrieve the first value within each group.
+   **Example**
+   -  `SELECT Category, FIRST(ProductName) AS FirstProduct`<br>
+      `FROM Products`<br>
+      `GROUP BY Category;`<br>
+
+ - **8. LAST():**
+   - **Description:** The LAST() function returns the last value in a grouped set of values. However, MySQL does not have a built-in LAST() function like 
+     it has FIRST(). You can achieve similar results using subqueries or ordering the data in descending order and then using LIMIT.
+     **Example**
+   -  `SELECT Category, ProductName AS LastProduct`<br>
+      `FROM Products`<br>
+      `WHERE (Category, DateAdded) IN (`<br>
+      `SELECT Category, MAX(DateAdded)`<br>
+      `FROM Products`<br>
+      `GROUP BY Category`<br>
+      `);`
