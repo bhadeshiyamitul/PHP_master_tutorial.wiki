@@ -45,10 +45,37 @@
         - 'address',
         - 'mobile',
         - 'gender(radio button)',
-        - 'hobbies(checkbox multi select)'
+        - 'hobbies(checkbox multi check)'
         - 'country (dropdown)'
         - 'status (dropdown)'
         - 'city (dropdown)'
         - 'image'
 
 3) Various practice examples  at least 5-6 
+     - employee table column name above (one column as userid)
+     - employee login column name     
+         - 'id'
+         - 'email'
+         - 'password'
+
+     - blog table column name
+         - 'id'
+         - 'userid'
+         - 'title'
+         - 'description'
+         - 'image'
+
+     
+     - examples
+         - register
+         - login
+         - display login user using session
+              - (column display ('email', 'name',' address', 'image'))
+         - add blog menu
+              - CRUD operation blog (blog display user-wise)
+              - blog data insert & update using jQuery Ajax
+              - validation required (client & serve side)
+ 
+
+
+
