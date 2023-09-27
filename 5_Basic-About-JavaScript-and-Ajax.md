@@ -1,19 +1,7 @@
 ## Basic About JavaScript and Ajax
    **Javascript**
    - Javascript is a MUST for students and working professionals to become a great Software Engineer specially when they are working in Web Development 
-     Domain. I will list down some of the key advantages of learning Javascript:
-   - Javascript is the most popular programming language in the world and that makes it a programmer’s great choice. Once you learnt Javascript, it helps 
-     you developing great front-end as well as back-end softwares using different Javascript based frameworks like jQuery, Node.JS etc.
-   - Javascript is everywhere, it comes installed on every modern web browser and so to learn Javascript you really do not need any special environment 
-     setup. For example Chrome, Mozilla Firefox , Safari and every browser you know as of today, supports Javascript.
-   - Javascript helps you create really beautiful and crazy fast websites. You can develop your website with a console like look and feel and give your 
-     users the best Graphical User Experience.
-   - JavaScript usage has now extended to mobile app development, desktop app development, and game development. This opens many opportunities for you as 
-     Javascript Programmer.
-   - Due to high demand, there is tons of job growth and high pay for those who know JavaScript. You can navigate over to different job sites to see what 
-     having JavaScript skills looks like in the job market.
-   - Great thing about Javascript is that you will find tons of frameworks and Libraries already developed which can be used directly in your software 
-     development to reduce your time to market.
+     Domain. I will list down some of the key advantages of learning Javascript:   
 
         - **Client-Side Language:** JavaScript is primarily a client-side scripting language, meaning it runs in the web browser on the user's 
            device. It can manipulate the Document Object Model (DOM) of a web page, allowing it to interact with HTML and CSS to create dynamic and 
@@ -52,4 +40,105 @@
 
         - **Server-Side JavaScript:** While primarily used in the browser, JavaScript can also run on the server using technologies like Node.js. 
             Server-side JavaScript allows for building full-stack web applications.
+  
+    - Example 
+        **1. Displaying an Alert:** This example shows a simple alert message when a button is clicked.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <button onclick="showAlert()">Click Me</button>
+        <script>
+        function showAlert() {
+            alert("Hello, World!");
+        }
+        </script>
+        </body>
+        </html>
+        **2. Changing Text Content:** This example demonstrates how to change the text content of an HTML element when a button is clicked.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <p id="demo">This is a paragraph.</p>
+        <button onclick="changeText()">Change Text</button>
+        <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML = "Text changed!";
+        }
+        </script>
+        </body>
+        </html>
+
+        **3. Handling User Input:**  Capture user input from a text field and display it on the page.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <input type="text" id="userInput" placeholder="Type something">
+        <button onclick="showInput()">Submit</button>
+        <p id="output"></p>
+        <script>
+        function showInput() {
+            var userInput = document.getElementById("userInput").value;
+            document.getElementById("output").innerHTML = "You typed: " + userInput;
+        }
+        </script>
+        </body>
+        </html>
+
+        **4. Conditional Statements:**  Use an if statement to check if a number is greater than or equal to 18.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <p id="output"></p>
+        <script>
+        var age = 20;
+        if (age >= 18) {
+            document.getElementById("output").innerHTML = "You are an adult.";
+        } else {
+            document.getElementById("output").innerHTML = "You are not an adult.";
+        }
+        </script>
+        </body>
+        </html>
+
+        **5. Loops:** Use a for loop to display numbers from 1 to 5.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <p id="output"></p>
+        <script>
+        var result = "";
+        for (var i = 1; i <= 5; i++) {
+            result += i + " ";
+        }
+        document.getElementById("output").innerHTML = result;
+        </script>
+        </body>
+        </html>
+
+        **6. Arrays and Functions:** Create an array of colors and a function to display them in a list.
+        
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <ul id="colorList"></ul>
+        <script>
+        var colors = ["Red", "Green", "Blue", "Yellow", "Orange"];
+        function displayColors() {
+            var colorList = document.getElementById("colorList");
+            for (var i = 0; i < colors.length; i++) {
+                var listItem = document.createElement("li");
+                listItem.textContent = colors[i];
+                colorList.appendChild(listItem);
+            }
+        }
+        displayColors();
+        </script>
+        </body>
+        </html>
+
 
