@@ -100,4 +100,3 @@
      index order.
    - **Multidimensional array −** An array containing one or more arrays and values are accessed using multiple indices.
    - For full details now open this link (https://tutorialsclass.com/php-array/)
-
