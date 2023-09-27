@@ -6,7 +6,7 @@
           the concerns of an application into three distinct components: Model, View, and Controller. Here's a basic overview of each component and their 
           roles within an MVC structure:
 
-        - **Model:**
+         **Model:**
           - **Role**: The Model represents the application's data and business logic. It is responsible for data retrieval, storage, manipulation, and 
               validation.
           - **Responsibilities:**
