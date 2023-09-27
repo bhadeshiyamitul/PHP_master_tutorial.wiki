@@ -38,5 +38,17 @@
           ?>
 
 2) CRUD operation with single table 
+    - employee table 
+    - column name       
+        - 'id'
+        - 'name',
+        - 'address',
+        - 'mobile',
+        - 'gender(radio button)',
+        - 'hobbies(checkbox multi select)'
+        - 'country (dropdown)'
+        - 'status (dropdown)'
+        - 'city (dropdown)'
+        - 'image'
 
 3) Various practice examples  at least 5-6 
