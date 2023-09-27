@@ -153,7 +153,36 @@ Please cover below points and also do practice on the PHPMyAdmin
            `[ { INNER JOIN | LEFT [OUTER] JOIN| RIGHT [OUTER] JOIN } table2`<br>
            `ON table1.column1 = table2.column1 ]`<br> 
 
-(https://www.javatpoint.com/mysql-where)
+ - **MySQL ORDER BY Clause**
+    - The MYSQL ORDER BY Clause is used to sort the records in ascending or descending order.
+       - **Syntax**
+           `SELECT expressions`<br>
+           `FROM tables`<br>
+           `[WHERE conditions]`<br>
+           `ORDER BY expression [ ASC | DESC ];`<br>
+
+ - **MySQL GROUP BY Clause**
+    - The MYSQL GROUP BY Clause is used to collect data from multiple records and group the result by one or more column. It is generally used in a 
+      SELECT statement.
+    - You can also use some aggregate functions like COUNT, SUM, MIN, MAX, AVG etc. on the grouped column.
+       - **Syntax**
+           `SELECT expression1, expression2, ... expression_n,`<br>
+           `aggregate_function (expression)`<br>
+           `FROM tables`<br>
+           `[WHERE conditions]`<br>
+           `GROUP BY expression1, expression2, ... expression_n;`<br>
+
+- **MySQL HAVING Clause**
+    - MySQL HAVING Clause is used with GROUP BY clause. It always returns the rows where condition is TRUE
+       - **Syntax**<br>
+           `SELECT expression1, expression2, ... expression_n,`<br>
+           `aggregate_function (expression)`<br>
+           `FROM tables  `<br>
+           `[WHERE conditions]  `<br>
+           `GROUP BY expression1, expression2, ... expression_n  `<br>
+           `HAVING condition;`<br>
+
+   - (https://www.javatpoint.com/mysql-where)
 
 5) [Control Flow Function](https://www.javatpoint.com/mysql-if)
 
