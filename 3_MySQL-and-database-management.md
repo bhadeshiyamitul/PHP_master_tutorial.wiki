@@ -182,7 +182,7 @@ Please cover below points and also do practice on the PHPMyAdmin
 
  
 
-6) [Control Flow Function](https://www.javatpoint.com/mysql-if) 
+6) Control Flow Function (https://www.javatpoint.com/mysql-if) 
  - **1. Conditional Statements:**
     - if: The if statement allows you to execute a block of code if a specified condition evaluates to true.
        **Syntax**
@@ -260,8 +260,63 @@ Please cover below points and also do practice on the PHPMyAdmin
             `}`<br>
        
 
-7) [MySQL Conditions](https://www.javatpoint.com/mysql-and)
+7) MySQL Conditions (https://www.javatpoint.com/mysql-and)
+  - In MySQL, conditions are expressed as expressions that evaluate to either true or false. Common operators used in conditions include =, != (or <>), 
+    <, >, <=, >=, AND, OR, NOT, and parentheses to group conditions.
+    - **Syntax**<br>
+       - `column_name operator value`<br>
 
-8) [MySQL Join](https://www.javatpoint.com/mysql-join)
+  - **column_name:** The name of the column you want to compare.
+  - **operator:** The comparison operator used to define the condition.
+  - **value:** The value you want to compare against.
+    - **Example**
+  - 1 Retrieve all employees who are in the "Sales" department:
+    -  `SELECT * FROM Employees WHERE Department = 'Sales';`
+
+  - 2 Update the salary for employees with an age greater than 30:
+    -  `UPDATE Employees SET Salary = Salary * 1.1 WHERE Age > 30;`
+
+  - 3 Delete all orders placed before a certain date:
+    -  `DELETE FROM Orders WHERE OrderDate < '2023-01-01';`
+
+8) MySQL Join (https://www.javatpoint.com/mysql-join)
+  - **1. INNER JOIN:**
+    -  **Description:** Returns only the rows that have matching values in both tables being joined.
+       **Syntax** <br>
+       -  `SELECT column1, column2, ...`<br>
+          `FROM table1`<br>
+          `INNER JOIN table2 ON table1.column_name = table2.column_name;`<br>
+
+  - **2. LEFT JOIN (or LEFT OUTER JOIN):**
+    -  **Description:** Returns all rows from the left (first) table and the matched rows from the right (second) table. If there are no matches, it 
+        returns NULL values for columns from the right table.
+       **Syntax** <br>
+       -  `SELECT column1, column2, ...`<br>
+          `FROM table1`<br>
+          `LEFT JOIN table2 ON table1.column_name = table2.column_name;`<br>
+
+  - **3. RIGHT JOIN (or RIGHT OUTER JOIN):**
+    -  **Description:** Similar to LEFT JOIN but returns all rows from the right (second) table and the matched rows from the left (first) table. If 
+       there are no matches, it returns NULL values for columns from the left table.
+       **Syntax** <br>
+       - `SELECT column1, column2, ...`<br>
+         `FROM table1`<br>
+         `RIGHT JOIN table2 ON table1.column_name = table2.column_name;`<br>
+
+  - **4. FULL JOIN (or FULL OUTER JOIN):**
+    -  **Description:** Returns all rows when there is a match in either the left (first) table or the right (second) table. If there are no matches, it 
+       returns NULL values for columns from the non-matching table.
+       **Syntax** <br>
+       - `SELECT column1, column2, ...`<br>
+         `FROM table1`<br>
+         `FULL JOIN table2 ON table1.column_name = table2.column_name;`<br>
+
+  - **5. Self-Join:**
+    -  **Description:** A self-join is a join where a table is joined with itself. It's useful when you have hierarchical data or need to compare rows 
+       within the same table.
+       **Syntax** <br>
+       - `SELECT e1.EmployeeID, e1.FirstName, e1.LastName, e2.EmployeeID AS ManagerID, e2.FirstName AS ManagerFirstName, e2.LastName AS ManagerLastName`<br>
+         `FROM Employees e1`<br>
+         `LEFT JOIN Employees e2 ON e1.ManagerID = e2.EmployeeID;`<br>
 
 9) [Aggregate Functions](https://www.javatpoint.com/mysql-aggregate-functions)
