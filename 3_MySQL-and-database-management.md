@@ -34,11 +34,109 @@ Please cover below points and also do practice on the PHPMyAdmin
      - **GEOMETRY:** Stores spatial data for geographic information systems (GIS), length varies.
    - (https://www.javatpoint.com/mysql-data-types)
 
-2) [MySQL Database](https://www.javatpoint.com/mysql-create-database) 
+2) MySQL Database
+- MySQL is an open-source relational database management system (RDBMS) that efficiently stores, manages, and retrieves structured data. It uses SQL 
+  (Structured Query Language) for data manipulation, provides robust data security, supports various storage engines, and is widely used for web 
+  applications, business systems, and more due to its reliability and scalability.
+  - (https://www.javatpoint.com/mysql-create-database) 
 
-3) [Table & Views](https://www.javatpoint.com/mysql-create-table)
+3) MySQL Connect
+- First, we need to make connection between PHP & MySQL Server. Then, PHP will be able to interact with MySQL database and access data.
+- **PHP-MySQL connection using MySQLi functions:**
+   - MySQLi stands for MySQL improved. The MySQLi extension was introduced with PHP version 5.0.0. We will interact with MySQL using various PHP 
+     functions starting with “mysqli_”.
+   - **Syntax**
+     - mysqli_connect('server','username','password','database');
 
-4) [MySQL Clauses](https://www.javatpoint.com/mysql-where)
+4) Table & Views
+   - **Create a Table:**
+   - To create a new table in a database, you can use the CREATE TABLE statement. Here's the 
+      - **Syntax** <br>
+         `CREATE TABLE table_name (` <br>
+            `column1 datatype,` <br>
+            `column2 datatype,` <br>
+            `...` <br>
+            `columnN datatype` <br>
+         `);`<br>
+
+   - **Alter a Table:**
+   - You can use the ALTER TABLE statement to modify an existing table. For example, to add a new column: 
+      - **Syntax** <br>
+         `ALTER TABLE table_name` <br>
+         `ADD column_name datatype;` <br>
+
+   - **Show Tables:**
+   - To list all the tables in a database, you can use various methods depending on the database system. For MySQL, you can use:
+      - **Syntax** <br>
+         `SHOW TABLES;` <br>
+
+   - **Rename a Table:**
+   - To rename an existing table, you can use the RENAME TABLE statement. Here's the syntax:
+      - **Syntax** <br>
+         `RENAME TABLE old_table_name TO new_table_name;` <br>
+
+   - **Truncate a Table:**
+   - The TRUNCATE TABLE statement is used to remove all rows from an existing table while keeping the table structure intact. Be cautious, as it deletes 
+      all data in the table.
+      - **Syntax** <br>
+         `TRUNCATE TABLE table_name;` <br>
+
+   - **Describe a Table:**
+   - To retrieve information about the structure of a table, including its columns and data types, you can use the DESCRIBE or DESC statement. The syntax varies by database system:
+      - **Syntax** <br>
+         `DESCRIBE table_name;` <br>
+
+   - **Drop a Table:**
+   - The DROP TABLE statement deletes an existing table along with all its data. Be extremely cautious when using this command, as it is irreversible.
+      - **Syntax** <br>
+         `DROP TABLE table_name;` <br>
+
+   - **Add a Column:**
+   - To add a new column to an existing table, you can use the ALTER TABLE statement with the ADD COLUMN clause.
+      - **Syntax** <br>
+         `ALTER TABLE table_name ADD COLUMN new_column_name datatype;` <br>
+
+   - **Delete a Column:**
+   - To delete an existing column from a table, you can also use the ALTER TABLE statement.
+      - **Syntax** <br>
+         `ALTER TABLE table_name DROP COLUMN column_name;` <br>
+
+   - **Show Columns:**
+   - To view information about columns in a MySQL table, you can use the SHOW COLUMNS or DESCRIBE statement. These commands provide details about the 
+      columns in the specified table, including their names, data types, default values, and more.
+      - **Syntax** <br>
+         `SHOW COLUMNS FROM table_name;` <br>
+
+   - **VIEW**
+   - A view is a database object that has no values. Its contents are based on the base table. It contains rows and columns similar to the real table. In 
+     MySQL, the View is a virtual table created by a query by joining one or more tables. It is operated similarly to the base table but does not contain 
+     any data of its own. The View and table have one main difference that the views are definitions built on top of other tables (or views). If any 
+     changes occur in the underlying table, the same changes reflected in the View also.
+      - **Syntax** <br>
+         `CREATE VIEW view_name AS` <br>
+          `SELECT column1, column2, ...` <br>
+          `FROM table_name` <br>
+          `WHERE condition;` <br>
+
+   - (https://www.javatpoint.com/mysql-create-table)
+
+5) MySQL Clauses
+  - The WHERE clause allows you to filter rows from a table based on one or more conditions. It enables you to select, update, or delete only the rows 
+    that meet the specified criteria, making your queries more precise and tailored to your needs.
+     - **Syntax**
+        - SELECT <br>
+            `SELECT column1, column2, ...` <br>
+            `FROM table_name` <br>
+            `WHERE condition;` <br>
+        - UPDATE <br>
+            `UPDATE table_name` <br>
+            `SET column1 = value1, column2 = value2, ...` <br>
+            `WHERE condition;` <br>
+        - DELETE <br>
+           ` DELETE FROM table_name` <br>
+            `WHERE condition;` <br>
+
+(https://www.javatpoint.com/mysql-where)
 
 5) [Control Flow Function](https://www.javatpoint.com/mysql-if)
 
