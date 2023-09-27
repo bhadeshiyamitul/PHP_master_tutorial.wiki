@@ -1,5 +1,5 @@
 ## Working with PHP and MySQL
 
-`<?php`
- `echo "Hi there";`
+`<?php` <br>
+ `echo "Hi there";` <br>
 `?>`
