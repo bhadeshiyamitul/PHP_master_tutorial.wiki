@@ -100,3 +100,66 @@
      index order.
    - **Multidimensional array −** An array containing one or more arrays and values are accessed using multiple indices.
    - For full details now open this link (https://tutorialsclass.com/php-array/)
+
+   - **1 array_push()** - Push one or more elements onto the end of an array:
+      **Example:**
+         $stack = array("orange", "banana");
+         array_push($stack, "apple", "cherry");
+
+   - **2 array_pop()** - Pop the element off the end of an array:
+      **Example:**
+         $stack = array("orange", "banana", "apple");
+         $last_fruit = array_pop($stack);
+
+   - **3 array_merge()** - Merge one or more arrays into a new array:
+      **Example:**
+         $array1 = array("a", "b");
+         $array2 = array("c", "d");
+         $merged_array = array_merge($array1, $array2);
+
+   - **4 array_reverse()** - Reverse the order of elements in an array:
+      **Example:**
+         $fruits = array("apple", "banana", "cherry");
+         $reversed_fruits = array_reverse($fruits);
+
+   - **5 implode()** - The implode() function is used to join the elements of an array into a single string, with each element separated by a specified 
+      delimiter.
+      **Example:**
+         $fruits = array("apple", "banana", "cherry");
+         $fruitString = implode(", ", $fruits);
+
+   - **6 explode()** - The explode() function is used to split a string into an array of substrings based on a specified delimiter.
+      **Example:**
+         $fruitsString = "apple, banana, cherry";
+         $fruitsArray = explode(", ", $fruitsString);
+
+10) PHP Session
+   - Sessions are a powerful feature in PHP for maintaining user state and passing data between different parts of your web application. They are 
+     commonly used for user authentication, shopping carts, and other user-specific data storage scenarios.
+   - **session_start()** - This function is used to start or resume a session. It initializes a session or resumes the current session if one exists.
+   - $_SESSION - The $_SESSION superglobal is an associative array used to store session variables. You can set and retrieve session data using this 
+     array.
+      - Ex.  $_SESSION['variable_name'] = 'value';
+   - session_destroy() - This function is used to destroy the current session, effectively ending the user's session and deleting all session data.
+
+11) PHP Cookie
+   - In PHP, you can create, set, retrieve, and manage cookies using a combination of functions and the $_COOKIE superglobal. Here's an overview of these 
+     actions:
+    **1 Creating a Cookie:**
+       - name: The name of the cookie.
+       - value: The value of the cookie.
+       - expire: (Optional) The expiration time of the cookie, specified as a Unix timestamp. If not provided, the cookie will expire when the browser is 
+         closed.
+       - path: (Optional) The path on the server where the cookie is available.
+       - domain: (Optional) The domain for which the cookie is available.
+       - secure: (Optional) If true, the cookie is only transmitted over secure (HTTPS) connections.
+       - httponly: (Optional) If true, the cookie is accessible only through HTTP requests and not via JavaScript.
+       - **Syntax**
+       - setcookie(name, value, expire, path, domain, secure, httponly);
+       - Ex. setcookie("username", "john_doe", time() + 7 * 24 * 60 * 60, "/");
+    **2. Retrieving a Cookie:**
+       - Ex. $username = $_COOKIE["username"];
+    **Modifying a Cookie:**
+       - To modify a cookie, you can create a new cookie with the same name, effectively overwriting the previous one with updated values.
+    **Deleting a Cookie:**
+       - setcookie("username", "", time() - 3600, "/");
