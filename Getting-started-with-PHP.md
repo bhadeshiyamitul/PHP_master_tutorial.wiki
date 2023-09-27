@@ -29,4 +29,43 @@
 
 
 3) Lets Start 
-https://www.w3schools.com/php/default.asp
+  - https://www.w3schools.com/php/default.asp
+
+4) Basic PHP Syntax
+- A PHP script or code starts with "<?php" and ends with ?>
+- The default file extension for PHP files is “.php”. For example: file1.php
+- A PHP file normally contains some PHP statements, variables, functions and some HTML tags as well.
+- Let us start with a simple PHP script. We will create a program to print “Hello World!” using the PHP function echo.
+  - "<?php" <br>
+      echo "Hello World!"; <br>
+   ?>
+
+5) PHP Comments
+- Single Line Comment
+  - "<?php" <br>
+       echo "Hello World!"; // This is single line comment <br>
+       #This is also a single line comment<br>
+    ?>
+- Multiple Line Comment
+  - "<?php" <br>
+       /* This is a multiple line comment<br>
+       here we print Hello World statement */<br>
+       echo "Hello World!";<br>
+    ?>
+
+6) PHP Variables Rules
+- A variable starts with the $ sign, followed by the name of the variable
+- A variable name must start with a letter or the underscore character
+- A variable name cannot start with a number
+- A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+- Variable names are case-sensitive ($age and $AGE are two different variables)
+  - '<?php' <br>
+      $content = "Hello PHP!";<br>
+      $a = 10;<br>
+      $_msg = 'Hello again';<br>
+
+      echo $content;<br>
+      echo "<br>".$a;<br>
+      echo "<br>".$_msg;<br>
+    ?>
+
