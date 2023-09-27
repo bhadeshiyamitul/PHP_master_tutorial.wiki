@@ -141,7 +141,7 @@
         </body>
         </html>
 
-   **AJAX**
+   **AJAX** (https://www.tutorialspoint.com/ajax/index.htm)
     - Ajax full form(Asynchronous JavaScript and XML) is a technology used in web development to send and receive data from a server without having to 
       reload the entire web page. It enables you to create dynamic and interactive web applications by making asynchronous requests to a server and 
       updating the content on the page dynamically. Here's a basic description of Ajax along with a few examples:
