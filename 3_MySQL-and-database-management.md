@@ -4,7 +4,7 @@ Get started with MySQL Queries from [https://www.javatpoint.com/mysql-queries](h
 
 Please cover below points and also do practice on the PHPMyAdmin
 
-1) MySQL Data Types
+1) MySQL Data Types (https://www.javatpoint.com/mysql-data-types)
 - Three types of Mysql data types
   - **Numeric Types:**
      - **TINYINT:** Very small integers, typically with a length of 1 byte (8 bits).
@@ -32,13 +32,12 @@ Please cover below points and also do practice on the PHPMyAdmin
      - **VARBINARY:** Variable-length binary data, specified maximum length.
      - **JSON:** Stores JSON data for semi-structured information, length varies.
      - **GEOMETRY:** Stores spatial data for geographic information systems (GIS), length varies.
-   - (https://www.javatpoint.com/mysql-data-types)
 
-2) MySQL Database
+2) MySQL Database (https://www.javatpoint.com/mysql-create-database)
 - MySQL is an open-source relational database management system (RDBMS) that efficiently stores, manages, and retrieves structured data. It uses SQL 
   (Structured Query Language) for data manipulation, provides robust data security, supports various storage engines, and is widely used for web 
   applications, business systems, and more due to its reliability and scalability.
-  - (https://www.javatpoint.com/mysql-create-database) 
+ 
 
 3) MySQL Connect
 - First, we need to make connection between PHP & MySQL Server. Then, PHP will be able to interact with MySQL database and access data.
@@ -48,7 +47,7 @@ Please cover below points and also do practice on the PHPMyAdmin
    - **Syntax**
      - mysqli_connect('server','username','password','database');
 
-4) Table & Views
+4) Table & Views (https://www.javatpoint.com/mysql-create-table)
    - **Create a Table:**
    - To create a new table in a database, you can use the CREATE TABLE statement. Here's the 
       - **Syntax** <br>
@@ -118,9 +117,8 @@ Please cover below points and also do practice on the PHPMyAdmin
           `FROM table_name` <br>
           `WHERE condition;` <br>
 
-   - (https://www.javatpoint.com/mysql-create-table)
 
-5) MySQL Clauses
+5) MySQL Clauses (https://www.javatpoint.com/mysql-where)
   - **WHERE clause**
     - The WHERE clause allows you to filter rows from a table based on one or more conditions. It enables you to select, update, or delete only the rows 
       that meet the specified criteria, making your queries more precise and tailored to your needs.
@@ -182,12 +180,88 @@ Please cover below points and also do practice on the PHPMyAdmin
            `GROUP BY expression1, expression2, ... expression_n  `<br>
            `HAVING condition;`<br>
 
-   - (https://www.javatpoint.com/mysql-where)
+ 
 
-5) [Control Flow Function](https://www.javatpoint.com/mysql-if)
+6) [Control Flow Function](https://www.javatpoint.com/mysql-if) 
+ - **1. Conditional Statements:**
+    - if: The if statement allows you to execute a block of code if a specified condition evaluates to true.
+       **Syntax**
+        - `if (condition) {`
+            `// Code to execute if condition is true`
+          `}`
 
-6) [MySQL Conditions](https://www.javatpoint.com/mysql-and)
+    - else: The else statement is used in conjunction with if to execute an alternative block of code if the if condition is false.
+      **Syntax**
+        - `if (condition) {` <br>
+             `// Code to execute if condition is true` <br>
+          `} else {` <br>
+             `// Code to execute if condition is false` <br>
+          `} ` <br>
 
-7) [MySQL Join](https://www.javatpoint.com/mysql-join)
+     - elseif: The elseif statement can be used to add multiple conditions in a single control structure.
+      **Syntax**
+        - `if (condition1) {` <br>
+              `// Code to execute if condition1 is true`<br>
+          `} elseif (condition2) {`<br>
+              `// Code to execute if condition2 is true`<br>
+          `} else {`<br>
+              `// Code to execute if none of the conditions are true`<br>
+          `}`<br>
 
-8) [Aggregate Functions](https://www.javatpoint.com/mysql-aggregate-functions)
+   - **2. Switch Statement:**
+       - switch: The switch statement allows you to select one of many blocks of code to execute based on the value of an expression.
+       **Syntax**<br>
+        - `switch (expression) {`<br>
+            `case value1:`<br>
+               `// Code to execute if expression equals value1`<br>
+               `break;`<br>
+            `case value2:`<br>
+               `// Code to execute if expression equals value2`<br>
+               `break;`<br>
+            `default:`<br>
+               `// Code to execute if none of the cases match`<br>
+             `break;`<br>
+          `}`<br>
+   - **3. Looping Statements:**
+      - for: The for loop executes a block of code a specified number of times.
+        **Syntax**<br>
+          - `for ($i = 0; $i < 10; $i++) {`<br>
+               `// Code to execute in each iteration`<br>
+            `}`<br>
+
+      - while: The while loop executes a block of code as long as a specified condition is true.
+        **Syntax**<br>
+          - `while (condition) {`<br>
+               `// Code to execute while condition is true`<br>
+            `}`<br>
+
+      - do...while: The do...while loop is similar to while, but it always executes the code block at least once before checking the condition.
+        **Syntax**<br>
+          - `do {`<br>
+                `// Code to execute at least once`<br>
+            `} while (condition);`<br>
+
+       - foreach: The foreach loop is used to iterate over the elements of an array or other iterable objects.
+        **Syntax**<br>
+          - `foreach ($array as $element) {`<br>
+               `// Code to execute for each element in the array`<br>
+            `}`<br>
+
+   - ** 4. Function Control:**
+      - return: The return statement is used to exit a function and return a value to the calling code.
+      **Syntax**<br>
+          - `function add($a, $b) {`<br>
+               `return $a + $b;`<br>
+            `}`<br>
+      - exit: The exit function is used to terminate the script execution.
+      **Syntax**<br>
+          - `if ($condition) {`<br>
+               `exit("Script terminated");`<br>
+            `}`<br>
+       
+
+7) [MySQL Conditions](https://www.javatpoint.com/mysql-and)
+
+8) [MySQL Join](https://www.javatpoint.com/mysql-join)
+
+9) [Aggregate Functions](https://www.javatpoint.com/mysql-aggregate-functions)
