@@ -79,7 +79,7 @@
 - Array operators
   - For full details now open this link (https://tutorialsclass.com/php-operators/)
 
-8) Types of PHP Errors
+8) PHP Errors
  - There are four basic types of run-time errors in PHP:
    - **Notices:** These are small, non-critical errors that PHP encounters while executing a script. For example, if you are accessing a variable that 
      has not yet been defined. By default, such errors are not displayed to the user at all.
@@ -90,4 +90,14 @@
    - **Parse Error:** These errors also terminate the php script execution immediately. Beginners encounter these errors often, when there is mistake in 
      PHP code/syntax. For example, when we miss semicolon or does not close brackets properly.
    - For full details now open this link (https://tutorialsclass.com/php-errors/)
+
+9) PHP Arrays 
+ - PHP array is a linear data structure that can store more than one values under a single variable.
+
+   **Types of Arrays**
+   - **Numeric/Indexed Array −** An array with a numeric index. Values are stored and accessed in linear fashion.
+   - **Associative array −** An array with strings as an index. This stores element values in association with key values rather than in a strict linear 
+     index order.
+   - **Multidimensional array −** An array containing one or more arrays and values are accessed using multiple indices.
+   - For full details now open this link (https://tutorialsclass.com/php-array/)
 
