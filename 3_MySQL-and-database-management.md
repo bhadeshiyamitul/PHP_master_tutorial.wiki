@@ -121,20 +121,37 @@ Please cover below points and also do practice on the PHPMyAdmin
    - (https://www.javatpoint.com/mysql-create-table)
 
 5) MySQL Clauses
-  - The WHERE clause allows you to filter rows from a table based on one or more conditions. It enables you to select, update, or delete only the rows 
-    that meet the specified criteria, making your queries more precise and tailored to your needs.
-     - **Syntax**
-        - SELECT <br>
-            `SELECT column1, column2, ...` <br>
-            `FROM table_name` <br>
-            `WHERE condition;` <br>
-        - UPDATE <br>
-            `UPDATE table_name` <br>
-            `SET column1 = value1, column2 = value2, ...` <br>
-            `WHERE condition;` <br>
-        - DELETE <br>
-           ` DELETE FROM table_name` <br>
-            `WHERE condition;` <br>
+  - **WHERE clause**
+    - The WHERE clause allows you to filter rows from a table based on one or more conditions. It enables you to select, update, or delete only the rows 
+      that meet the specified criteria, making your queries more precise and tailored to your needs.
+       - **Syntax**
+          - SELECT <br>
+              `SELECT column1, column2, ...` <br>
+              `FROM table_name` <br>
+              `WHERE condition;` <br>
+          - UPDATE <be>
+              `UPDATE table_name` <br>
+              `SET column1 = value1, column2 = value2, ...` <br>
+              `WHERE condition;` <br>
+          - DELETE <be>
+              `DELETE FROM table_name` <br>
+              `WHERE condition;` <br>
+
+ - **MySQL Distinct Clause**
+    - MySQL DISTINCT clause is used to remove duplicate records from the table and fetch only the unique records. The DISTINCT clause is only used with 
+      the SELECT statement.
+       - **Syntax**
+           `SELECT DISTINCT expressions`<br>
+           `FROM tables`<br>
+           `[WHERE conditions];`<br>
+
+ - **MySQL FROM Clause**
+    - The MySQL FROM Clause is used to select some records from a table. It can also be used to retrieve records from multiple tables using JOIN 
+      condition.
+       - **Syntax**
+           `FROM table1`<br>
+           `[ { INNER JOIN | LEFT [OUTER] JOIN| RIGHT [OUTER] JOIN } table2`<br>
+           `ON table1.column1 = table2.column1 ]`<br> 
 
 (https://www.javatpoint.com/mysql-where)
 
