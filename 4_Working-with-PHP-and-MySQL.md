@@ -49,7 +49,6 @@
         - 'country (dropdown)'
         - 'status (dropdown)'
         - 'city (dropdown)'
-        - 'image'
 
 3) Various practice examples  at least 5-6 
      - employee table column name above (one column as userid)
@@ -57,6 +56,7 @@
          - 'id'
          - 'email'
          - 'password'
+         - 'usertype' enum datatype set ('normal','client')
 
      - blog table column name
          - 'id'
@@ -70,11 +70,13 @@
          - register
          - login
          - display login user using session
-              - (column display ('email', 'name',' address', 'image'))
+              - (column display ('email', 'name',' address'))
          - add blog menu
               - CRUD operation blog (blog display user-wise)
               - blog data insert & update using jQuery Ajax
               - validation required (client & serve side)
+         - normal user login (CRUD operation blog)
+         - client user login (display only blog record not insert , update & delete)
  
 
 
