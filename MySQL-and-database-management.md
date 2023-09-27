@@ -4,23 +4,18 @@ Get started with MySQL Queries from [https://www.javatpoint.com/mysql-queries](h
 
 Please cover below points and also do practice on the PHPMyAdmin
 
-1) [https://www.javatpoint.com/mysql-data-types](https://www.javatpoint.com/mysql-data-types)
+1) [MySQL Data Types](https://www.javatpoint.com/mysql-data-types)
 
-1) [https://www.javatpoint.com/mysql-create-database](https://www.javatpoint.com/mysql-create-database) 
+2) [MySQL Database](https://www.javatpoint.com/mysql-create-database) 
 
-2) [https://www.javatpoint.com/mysql-create-table](https://www.javatpoint.com/mysql-create-table)
+3) [Table & Views](https://www.javatpoint.com/mysql-create-table)
 
-3) [https://www.javatpoint.com/mysql-show-list-tables](https://www.javatpoint.com/mysql-show-list-tables)
+4) [MySQL Clauses](https://www.javatpoint.com/mysql-where)
 
-4) [https://www.javatpoint.com/mysql-where](https://www.javatpoint.com/mysql-where)
-
-5) [https://www.javatpoint.com/mysql-if](https://www.javatpoint.com/mysql-if)
+5) [Control Flow Function](https://www.javatpoint.com/mysql-if)
 
 6) [MySQL Conditions](https://www.javatpoint.com/mysql-and)
 
 7) [MySQL Join](https://www.javatpoint.com/mysql-join)
 
 8) [Aggregate Functions](https://www.javatpoint.com/mysql-aggregate-functions)
-
-
-
