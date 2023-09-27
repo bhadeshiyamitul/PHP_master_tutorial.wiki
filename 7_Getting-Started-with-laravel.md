@@ -1,4 +1,6 @@
-## Getting Started with laravel (https://laravel.com/docs/10.x/installation)
+## Getting Started with laravel 
+  https://laravel.com/docs/10.x/installation
+
     - Basic of MVC
         - The Model-View-Controller (MVC) architectural pattern is a widely used design pattern for developing web applications. It helps in separating 
           the concerns of an application into three distinct components: Model, View, and Controller. Here's a basic overview of each component and their 
