@@ -1,5 +1,5 @@
 ## Basic About JavaScript and Ajax
-   **Javascript**
+   **Javascript** (https://www.tutorialspoint.com/javascript/index.htm)
    - Javascript is a MUST for students and working professionals to become a great Software Engineer specially when they are working in Web Development 
      Domain. I will list down some of the key advantages of learning Javascript:   
 
@@ -140,5 +140,94 @@
         </script>
         </body>
         </html>
+
+   **AJAX**
+    - Ajax full form(Asynchronous JavaScript and XML) is a technology used in web development to send and receive data from a server without having to 
+      reload the entire web page. It enables you to create dynamic and interactive web applications by making asynchronous requests to a server and 
+      updating the content on the page dynamically. Here's a basic description of Ajax along with a few examples:
+   
+      **1. Fetching Data from a Server:**  In this example, we use Ajax to fetch data from a server (in this case, a JSON file) and display it on a web 
+           page without refreshing the page.
+       
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <button onclick="loadData()">Load Data</button>
+        <p id="data"></p>
+          <script>
+            function loadData() {
+            var xhr = new XMLHttpRequest();
+            xhr.onreadystatechange = function() {
+            if (xhr.readyState == 4 && xhr.status == 200) {
+            var data = JSON.parse(xhr.responseText);
+            document.getElementById("data").innerHTML = data.message;
+            }
+            };
+            xhr.open("GET", "data.json", true);
+            xhr.send();
+            }
+          </script>
+        </body>
+        </html>
+
+        **2. Submitting Form Data:** This example shows how to use Ajax to submit form data to a server without reloading the page.
+
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <form id="myForm">
+        <input type="text" name="name" placeholder="Name">
+        <input type="email" name="email" placeholder="Email">
+        <button type="button" onclick="submitForm()">Submit</button>
+        </form>
+        <p id="response"></p>
+          <script>
+            function submitForm() {
+            var form = document.getElementById("myForm");
+            var formData = new FormData(form);
+            var xhr = new XMLHttpRequest();
+            xhr.onreadystatechange = function() {
+            if (xhr.readyState == 4 && xhr.status == 200) {
+            document.getElementById("response").innerHTML = xhr.responseText;
+            }
+            };
+            xhr.open("POST", "process.php", true);
+            xhr.send(formData);
+            }
+          </script>
+        </body>
+        </html>
+
+        **3. Auto-Suggest Search:** In this example, Ajax is used to provide auto-suggestions as a user types in a search box.
+
+        <!DOCTYPE html>
+        <html>
+        <body>
+        <input type="text" id="search" onkeyup="getSuggestions()">
+        <ul id="suggestions"></ul>
+          <script>
+            function getSuggestions() {
+            var input = document.getElementById("search").value;
+            var xhr = new XMLHttpRequest();
+            xhr.onreadystatechange = function() {
+            if (xhr.readyState == 4 && xhr.status == 200) {
+            var suggestions = JSON.parse(xhr.responseText);
+            var list = document.getElementById("suggestions");
+            list.innerHTML = "";
+            suggestions.forEach(function(item) {
+              var listItem = document.createElement("li");
+              listItem.textContent = item;
+              list.appendChild(listItem);
+            });
+            }
+            };
+            xhr.open("GET", "suggest.php?q=" + input, true);
+            xhr.send();
+            }
+          </script>
+        </body>
+        </html>
+
+
 
 
