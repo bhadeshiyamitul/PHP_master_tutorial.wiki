@@ -69,17 +69,17 @@
       `echo "<br>".$_msg;` <br>
     `?>`
 
-7) PHP Operators
-- Arithmetic operators
-- Assignment operators
-- Comparison operators
-- Increment/Decrement operators
-- Logical operators
-- String operators
-- Array operators
-  - For full details now open this link (https://tutorialsclass.com/php-operators/)
+7) PHP Operators (https://tutorialsclass.com/php-operators/)
+   - Arithmetic operators
+   - Assignment operators
+   - Comparison operators
+   - Increment/Decrement operators
+   - Logical operators
+   - String operators
+   - Array operators
+ 
 
-8) PHP Errors
+8) PHP Errors (https://tutorialsclass.com/php-errors/)
  - There are four basic types of run-time errors in PHP:
    - **Notices:** These are small, non-critical errors that PHP encounters while executing a script. For example, if you are accessing a variable that 
      has not yet been defined. By default, such errors are not displayed to the user at all.
@@ -89,7 +89,7 @@
      script’s execution. By default these are visible to the users in browser.
    - **Parse Error:** These errors also terminate the php script execution immediately. Beginners encounter these errors often, when there is mistake in 
      PHP code/syntax. For example, when we miss semicolon or does not close brackets properly.
-   - For full details now open this link (https://tutorialsclass.com/php-errors/)
+  
 
 9) PHP Arrays 
  - PHP array is a linear data structure that can store more than one values under a single variable.
@@ -133,7 +133,7 @@
          $fruitsString = "apple, banana, cherry";
          $fruitsArray = explode(", ", $fruitsString);
 
-10) PHP Session
+10) PHP Session (https://tutorialsclass.com/php-session/)
    - Sessions are a powerful feature in PHP for maintaining user state and passing data between different parts of your web application. They are 
      commonly used for user authentication, shopping carts, and other user-specific data storage scenarios.
    - **session_start()** - This function is used to start or resume a session. It initializes a session or resumes the current session if one exists.
@@ -142,7 +142,7 @@
       - Ex.  $_SESSION['variable_name'] = 'value';
    - session_destroy() - This function is used to destroy the current session, effectively ending the user's session and deleting all session data.
 
-11) PHP Cookie
+11) PHP Cookie (https://tutorialsclass.com/php-cookies/)
    - In PHP, you can create, set, retrieve, and manage cookies using a combination of functions and the $_COOKIE superglobal. Here's an overview of these 
      actions:
     **1 Creating a Cookie:**
@@ -154,9 +154,9 @@
        - domain: (Optional) The domain for which the cookie is available.
        - secure: (Optional) If true, the cookie is only transmitted over secure (HTTPS) connections.
        - httponly: (Optional) If true, the cookie is accessible only through HTTP requests and not via JavaScript.
-       - **Syntax**
-       - setcookie(name, value, expire, path, domain, secure, httponly);
-       - Ex. setcookie("username", "john_doe", time() + 7 * 24 * 60 * 60, "/");
+          - **Syntax**
+          - setcookie(name, value, expire, path, domain, secure, httponly);
+          - Ex. setcookie("username", "john_doe", time() + 7 * 24 * 60 * 60, "/");
     **2. Retrieving a Cookie:**
        - Ex. $username = $_COOKIE["username"];
     **Modifying a Cookie:**
