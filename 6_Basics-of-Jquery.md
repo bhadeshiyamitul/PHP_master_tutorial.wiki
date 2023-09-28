@@ -1,5 +1,5 @@
 ## Basics of Jquery
-    **Jquery** (https://www.javatpoint.com/jquery-tutorial)
+ **Jquery** (https://www.javatpoint.com/jquery-tutorial)<br>
       - jQuery is a fast, small, and feature-rich JavaScript library that simplifies web development by providing an easy-to-use, cross-browser-compatible 
         way to interact with HTML documents, handle events, perform animations, and make AJAX requests. It abstracts many complex and repetitive tasks, 
         making it a powerful tool for web developers. Here's a basic description of jQuery along with an example:
@@ -29,7 +29,7 @@
             </body>
             </html>
 
-     **In this example:**
+ **In this example:**
 
         - We include the jQuery library by adding a <script> tag with the jQuery source URL. It's essential to include jQuery before your custom script.
         - We create an HTML button with the id "toggleButton" and a hidden <p> element with the id "message."
