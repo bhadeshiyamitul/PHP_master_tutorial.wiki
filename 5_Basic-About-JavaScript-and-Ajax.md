@@ -41,8 +41,8 @@
         - **Server-Side JavaScript:** While primarily used in the browser, JavaScript can also run on the server using technologies like Node.js. 
             Server-side JavaScript allows for building full-stack web applications.
   
-    - Example 
-        **1. Displaying an Alert:** This example shows a simple alert message when a button is clicked.
+- Example <br>
+  **1. Displaying an Alert:** This example shows a simple alert message when a button is clicked.
         
         <!DOCTYPE html>
         <html>
@@ -55,7 +55,7 @@
         </script>
         </body>
         </html>
-        **2. Changing Text Content:** This example demonstrates how to change the text content of an HTML element when a button is clicked.
+   **2. Changing Text Content:** This example demonstrates how to change the text content of an HTML element when a button is clicked.
         
         <!DOCTYPE html>
         <html>
@@ -70,7 +70,7 @@
         </body>
         </html>
 
-        **3. Handling User Input:**  Capture user input from a text field and display it on the page.
+   **3. Handling User Input:**  Capture user input from a text field and display it on the page.
         
         <!DOCTYPE html>
         <html>
@@ -87,7 +87,7 @@
         </body>
         </html>
 
-        **4. Conditional Statements:**  Use an if statement to check if a number is greater than or equal to 18.
+   **4. Conditional Statements:**  Use an if statement to check if a number is greater than or equal to 18.
         
         <!DOCTYPE html>
         <html>
@@ -104,7 +104,7 @@
         </body>
         </html>
 
-        **5. Loops:** Use a for loop to display numbers from 1 to 5.
+   **5. Loops:** Use a for loop to display numbers from 1 to 5.
         
         <!DOCTYPE html>
         <html>
@@ -120,7 +120,7 @@
         </body>
         </html>
 
-        **6. Arrays and Functions:** Create an array of colors and a function to display them in a list.
+   **6. Arrays and Functions:** Create an array of colors and a function to display them in a list.
         
         <!DOCTYPE html>
         <html>
@@ -149,84 +149,84 @@
       **1. Fetching Data from a Server:**  In this example, we use Ajax to fetch data from a server (in this case, a JSON file) and display it on a web 
            page without refreshing the page.
        
-        <!DOCTYPE html>
-        <html>
-        <body>
-        <button onclick="loadData()">Load Data</button>
-        <p id="data"></p>
-          <script>
-            function loadData() {
-            var xhr = new XMLHttpRequest();
-            xhr.onreadystatechange = function() {
-            if (xhr.readyState == 4 && xhr.status == 200) {
-            var data = JSON.parse(xhr.responseText);
-            document.getElementById("data").innerHTML = data.message;
-            }
-            };
-            xhr.open("GET", "data.json", true);
-            xhr.send();
-            }
-          </script>
-        </body>
-        </html>
+        `<!DOCTYPE html>`<br>
+        `<html>`<br>
+        `<body>`<br>
+        `<button onclick="loadData()">Load Data</button>`<br>
+        `<p id="data"></p>`<br>
+          `<script>`<br>
+            `function loadData() {`<br>
+            `var xhr = new XMLHttpRequest();`<br>
+            `xhr.onreadystatechange = function() {`<br>
+            `if (xhr.readyState == 4 && xhr.status == 200) {`<br>
+            `var data = JSON.parse(xhr.responseText);`<br>
+            `document.getElementById("data").innerHTML = data.message;`<br>
+            `}`<br>
+            `};`<br>
+            `xhr.open("GET", "data.json", true);`<br>
+            `xhr.send();`<br>
+            `}`<br>
+          `</script>`<br>
+        `</body>`<br>
+        `</html>`<br>
 
         **2. Submitting Form Data:** This example shows how to use Ajax to submit form data to a server without reloading the page.
 
-        <!DOCTYPE html>
-        <html>
-        <body>
-        <form id="myForm">
-        <input type="text" name="name" placeholder="Name">
-        <input type="email" name="email" placeholder="Email">
-        <button type="button" onclick="submitForm()">Submit</button>
-        </form>
-        <p id="response"></p>
-          <script>
-            function submitForm() {
-            var form = document.getElementById("myForm");
-            var formData = new FormData(form);
-            var xhr = new XMLHttpRequest();
-            xhr.onreadystatechange = function() {
-            if (xhr.readyState == 4 && xhr.status == 200) {
-            document.getElementById("response").innerHTML = xhr.responseText;
-            }
-            };
-            xhr.open("POST", "process.php", true);
-            xhr.send(formData);
-            }
-          </script>
-        </body>
-        </html>
+        `<!DOCTYPE html>`<br>
+        `<html>`<br>
+        `<body>`<br>
+        `<form id="myForm">`<br>
+        `<input type="text" name="name" placeholder="Name">`<br>
+        `<input type="email" name="email" placeholder="Email">`<br>
+        `<button type="button" onclick="submitForm()">Submit</button>`<br>
+        `</form>`<br>
+        `<p id="response"></p>`<br>
+          `<script>`<br>
+            `function submitForm() {`<br>
+            `var form = document.getElementById("myForm");`<br>
+            `var formData = new FormData(form);`<br>
+            `var xhr = new XMLHttpRequest();`<br>
+            `xhr.onreadystatechange = function() {`<br>
+            `if (xhr.readyState == 4 && xhr.status == 200) {`<br>
+            `document.getElementById("response").innerHTML = xhr.responseText;`<br>
+            `}`<br>
+            `};`<br>
+            `xhr.open("POST", "process.php", true);`<br>
+            `xhr.send(formData);`<br>
+            `}`<br>
+          `</script>`<br>
+        `</body>`<br>
+        `</html>`<br>
 
         **3. Auto-Suggest Search:** In this example, Ajax is used to provide auto-suggestions as a user types in a search box.
 
-        <!DOCTYPE html>
-        <html>
-        <body>
-        <input type="text" id="search" onkeyup="getSuggestions()">
-        <ul id="suggestions"></ul>
-          <script>
-            function getSuggestions() {
-            var input = document.getElementById("search").value;
-            var xhr = new XMLHttpRequest();
-            xhr.onreadystatechange = function() {
-            if (xhr.readyState == 4 && xhr.status == 200) {
-            var suggestions = JSON.parse(xhr.responseText);
-            var list = document.getElementById("suggestions");
-            list.innerHTML = "";
-            suggestions.forEach(function(item) {
-              var listItem = document.createElement("li");
-              listItem.textContent = item;
-              list.appendChild(listItem);
-            });
-            }
-            };
-            xhr.open("GET", "suggest.php?q=" + input, true);
-            xhr.send();
-            }
-          </script>
-        </body>
-        </html>
+        `<!DOCTYPE html>`<br>
+        `<html>`<br>
+        `<body>`<br>
+        `<input type="text" id="search" onkeyup="getSuggestions()">`<br>
+        `<ul id="suggestions"></ul>`<br>
+          `<script>`<br>
+            `function getSuggestions() {`<br>
+            `var input = document.getElementById("search").value;`<br>
+            `var xhr = new XMLHttpRequest();`<br>
+            `xhr.onreadystatechange = function() {`<br>
+            `if (xhr.readyState == 4 && xhr.status == 200) {`<br>
+            `var suggestions = JSON.parse(xhr.responseText);`<br>
+            `var list = document.getElementById("suggestions");`<br>
+            `list.innerHTML = "";`<br>
+            `suggestions.forEach(function(item) {`<br>
+              `var listItem = document.createElement("li");`<br>
+              `listItem.textContent = item;`<br>
+              `list.appendChild(listItem);`<br>
+            `});`<br>
+            `}`<br>
+            `};`<br>
+            `xhr.open("GET", "suggest.php?q=" + input, true);`<br>
+            `xhr.send();`<br>
+            `}`<br>
+          `</script>`<br>
+        `</body>`<br>
+        `</html>`<br>
 
 
 
