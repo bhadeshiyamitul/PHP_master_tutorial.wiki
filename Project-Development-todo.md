@@ -1,1 +1,0 @@
-Here is the content for creating new development project for development 
