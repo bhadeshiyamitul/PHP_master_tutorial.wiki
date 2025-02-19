@@ -21,18 +21,18 @@ Change Order Status – Update processing/shipping stages.
 Generate Invoices – Auto-generate receipts.
 Refund & Return Requests – Handle customer claims.
 
-** 4. User Management **
+**4. User Management**
 
 Customer List – View all registered users.
 Block/Unblock Users – Control access.
 Manage User Roles – Admin, seller, customer.
 
-** 5. Payment Gateway Integration **
+**5. Payment Gateway Integration**
 
 Manage Payment Settings – Enable/disable methods.
 Transaction History – Record successful payments.
 
-** 6. Coupon & Discount Management **
+**6. Coupon & Discount Management**
 
 Create Promo Codes – Set percentage or fixed discounts.
 Usage Limits – Restrict based on conditions.
@@ -42,19 +42,19 @@ Usage Limits – Restrict based on conditions.
 Define Shipping Zones – Different rates per location.
 Set Delivery Time Estimates – Expected arrival dates.
 
-** 8. Reports & Analytics **
+**8. Reports & Analytics**
 
 Sales Reports – Total revenue & order trends.
 Customer Reports – Active users & top buyers.
 Product Reports – Best-selling products.
 
-** 9. SEO & Marketing Tools **
+**9. SEO & Marketing Tools**
 
 Meta Tags & Descriptions – Optimize product pages.
 Newsletter Subscription – Collect emails for marketing.
 Social Media Sharing – Share products on Facebook, Instagram, etc.
 
-** 10. Security & Authentication **
+**10. Security & Authentication**
 
 Admin Authentication – Secure admin panel.
 Customer Login Security – Hash passwords using bcrypt.
